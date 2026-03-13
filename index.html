@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satwik Kumar | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Satwik Kumar, a Full-Stack / Web Developer specializing in scalable, user-focused applications and data analytics.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- Viewport Glow Frame -->
+    <div class="viewport-glow"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <header class="glass-header">
+        <nav>
+            <div class="logo">
+                <a href="#home" class="logo-link">
+                    <img src="images/profile.jpg" alt="Satwik" class="nav-profile-img"
+                        onerror="this.style.display='none'">
+                    <span>SK.</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero section-hidden">
+            <div class="hero-content">
+                <p class="greeting">Hello, I'm</p>
+                <h1 class="name">Satwik Kumar</h1>
+                <h2 class="role"><span class="typed-text"></span><span class="cursor">&nbsp;</span></h2>
+                <p class="hero-desc">Transforming complex data into actionable insights and building scalable,
+                    user-focused applications.</p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    <a href="#projects" class="btn btn-secondary">View My Work</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/satwikkumar1/" target="_blank" aria-label="LinkedIn"><i
+                            class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/InevitableSk" target="_blank" aria-label="GitHub"><i
+                            class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#about"><i class="fa-solid fa-chevron-down"></i></a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-hidden">
+            <div class="container glass-card">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <p>I am a dedicated <strong>Problem-Solver</strong> and <strong>Team Player</strong>, currently
+                        pursuing a <strong>Bachelor of Technology in Computer Science and Engineering</strong> at Lovely
+                        Professional University. My background is defined by a versatile technical stack ranging from
+                        modern web development frameworks to robust data analysis tools.</p>
+                    <p>I have a proven track record of extracting meaningful insights from complex data, building
+                        end-to-end data pipelines, and creating predictive models. I'm eager to bring my analytical
+                        mindset and technical expertise to a forward-thinking organization.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-hidden">
+            <div class="container">
+                <h2 class="section-title text-center">Technical Expertise</h2>
+                <div class="skills-grid">
+                    <div class="skill-category glass-card">
+                        <h3><i class="fa-solid fa-code"></i> Languages</h3>
+                        <div class="tags">
+                            <span>Python</span><span>Java</span><span>C++</span><span>C</span><span>C#</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-card">
+                        <h3><i class="fa-solid fa-globe"></i> Web Technologies</h3>
+                        <div class="tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Streamlit</span><span>Flask</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-card">
+                        <h3><i class="fa-solid fa-chart-line"></i> Data & Analytics</h3>
+                        <div class="tags">
+                            <span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>TensorFlow</span><span>SQL</span><span>Power
+                                BI</span><span>Matplotlib</span><span>Seaborn</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-card">
+                        <h3><i class="fa-solid fa-screwdriver-wrench"></i> Tools & Platforms</h3>
+                        <div class="tags">
+                            <span>GitHub</span><span>MySQL</span><span>Oracle DB</span><span>Netlify</span><span>OBS
+                                Studio</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Infinite Marquee Ticker -->
+                <div class="skills-marquee-container">
+                    <div class="skills-marquee">
+                        <span>Python</span><span class="dot">•</span>
+                        <span>Java</span><span class="dot">•</span>
+                        <span>C++</span><span class="dot">•</span>
+                        <span>HTML/CSS</span><span class="dot">•</span>
+                        <span>JavaScript</span><span class="dot">•</span>
+                        <span>Streamlit</span><span class="dot">•</span>
+                        <span>Flask</span><span class="dot">•</span>
+                        <span>Pandas</span><span class="dot">•</span>
+                        <span>NumPy</span><span class="dot">•</span>
+                        <span>Scikit-learn</span><span class="dot">•</span>
+                        <span>TensorFlow</span><span class="dot">•</span>
+                        <span>SQL</span><span class="dot">•</span>
+                        <span>Power BI</span><span class="dot">•</span>
+                        <span>MySQL</span><span class="dot">•</span>
+                        <span>GitHub</span><span class="dot">•</span>
+                        <!-- Duplicated for infinite loop -->
+                        <span>Python</span><span class="dot">•</span>
+                        <span>Java</span><span class="dot">•</span>
+                        <span>C++</span><span class="dot">•</span>
+                        <span>HTML/CSS</span><span class="dot">•</span>
+                        <span>JavaScript</span><span class="dot">•</span>
+                        <span>Streamlit</span><span class="dot">•</span>
+                        <span>Flask</span><span class="dot">•</span>
+                        <span>Pandas</span><span class="dot">•</span>
+                        <span>NumPy</span><span class="dot">•</span>
+                        <span>Scikit-learn</span><span class="dot">•</span>
+                        <span>TensorFlow</span><span class="dot">•</span>
+                        <span>SQL</span><span class="dot">•</span>
+                        <span>Power BI</span><span class="dot">•</span>
+                        <span>MySQL</span><span class="dot">•</span>
+                        <span>GitHub</span><span class="dot">•</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-hidden">
+            <div class="container">
+                <h2 class="section-title text-center">Featured Projects</h2>
+                <div class="projects-grid">
+
+                    <div class="project-card glass-card">
+                        <div class="project-header">
+                            <span class="project-date">Nov '25 - Dec '25</span>
+                            <a href="https://github.com/Inevitablesk/Meta-Dashboard" target="_blank"><i
+                                    class="fa-brands fa-github"></i></a>
+                        </div>
+                        <h3>Meta Dashboard</h3>
+                        <p>Developed an interactive Power BI dashboard to analyze Meta (Facebook & Instagram)
+                            advertising performance, tracking audience demographic and geographic insights.</p>
+                        <div class="project-tech">
+                            <span>Power BI</span><span>DAX</span><span>Power Query</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card glass-card">
+                        <div class="project-header">
+                            <span class="project-date">Jun '25 - Jul '25</span>
+                            <a href="https://github.com/Inevitablesk/Excrel-Dashboard" target="_blank"><i
+                                    class="fa-brands fa-github"></i></a>
+                        </div>
+                        <h3>Interactive Excel Dashboard</h3>
+                        <p>Assembled a comprehensive interactive Excel dashboard to portray dataset insights using
+                            advanced functions like Pivot Tables, Charts, slicers, and formulas.</p>
+                        <div class="project-tech">
+                            <span>MS Excel</span><span>Pivot Tables</span><span>Slicers</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card glass-card">
+                        <div class="project-header">
+                            <span class="project-date">Feb '25 - Apr '25</span>
+                            <a href="https://github.com/Inevitablesk/-From-Data-to-Dollars-Salary-Trends-and-Predictions-in-AI-ML-Jobs-"
+                                target="_blank"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                        <h3>From Data to Dollars</h3>
+                        <p>An AI/ML Salary Trends & Predictions project. Built an end-to-end data pipeline to explore
+                            salary trends for tech roles and deployed a Linear Regression model from scratch.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>Pandas</span><span>Scikit-Learn</span><span>Matplotlib</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education section-hidden">
+            <div class="container">
+                <h2 class="section-title text-center">Education</h2>
+                <div class="timeline" style="max-width: 800px; margin: 0 auto;">
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-dot"></div>
+                        <h4>Bachelor of Technology - CSE</h4>
+                        <h5>Lovely Professional University <span>(Aug '23 - Present)</span></h5>
+                        <p>CGPA: 6.81</p>
+                        <p class="timeline-loc">Phagwara, Punjab</p>
+                    </div>
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-dot"></div>
+                        <h4>Intermediate</h4>
+                        <h5>Gyan Bharti Global School</h5>
+                        <p>Percentage: 68</p>
+                        <p class="timeline-loc">Gaya, Bihar</p>
+                    </div>
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-dot"></div>
+                        <h4>Matriculation</h4>
+                        <h5>Gyan Bharti Global School <span>(Sep '20 - Mar '21)</span></h5>
+                        <p>Percentage: 70%</p>
+                        <p class="timeline-loc">Gaya, Bihar</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="certificates section-hidden">
+            <div class="container">
+                <h2 class="section-title text-center">Certifications</h2>
+                <div class="cert-grid">
+                    <div class="cert-card glass-card">
+                        <div class="cert-info">
+                            <h4>Theory of Computation & Automata</h4>
+                            <p>Infosys Springboard | Aug '25</p>
+                        </div>
+                        <a href="images/cert-toc.png" target="_blank" class="btn btn-secondary cert-btn">
+                            <i class="fa-solid fa-eye"></i> View Certificate
+                        </a>
+                    </div>
+                    <div class="cert-card glass-card">
+                        <div class="cert-info">
+                            <h4>Master Generative AI & Tools</h4>
+                            <p>Infosys Springboard | Aug '25</p>
+                        </div>
+                        <a href="images/cert-genai.png" target="_blank" class="btn btn-secondary cert-btn">
+                            <i class="fa-solid fa-eye"></i> View Certificate
+                        </a>
+                    </div>
+                    <div class="cert-card glass-card">
+                        <div class="cert-info">
+                            <h4>Data Structures & Algorithms using Python</h4>
+                            <p>CSE Pathshala | Jul '25</p>
+                        </div>
+                        <a href="images/cert-dsa.png" target="_blank" class="btn btn-secondary cert-btn">
+                            <i class="fa-solid fa-eye"></i> View Certificate
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CV Section -->
+        <section id="cv" class="cv section-hidden">
+            <div class="container">
+                <h2 class="section-title text-center">My Resume</h2>
+                <div class="cv-container glass-card">
+                    <div class="cv-actions text-center">
+                        <a href="images/Satwik_Kumar_CV.pdf" download="Satwik_Kumar_CV.pdf" class="btn btn-primary">
+                            <i class="fa-solid fa-download"></i> Download CV (PDF)
+                        </a>
+                    </div>
+
+                    <!-- Themed CV Content View -->
+                    <div class="cv-viewer">
+                        <div class="cv-header text-center">
+                            <h3>Satwik Kumar</h3>
+                            <p>satwikkumar2105@gmail.com | +91-8092990431</p>
+                        </div>
+
+                        <div class="cv-body">
+                            <div class="cv-section">
+                                <h4>Skills</h4>
+                                <hr class="cv-divider">
+                                <ul>
+                                    <li><strong>Languages:</strong> Python, Java, C++, C, C#</li>
+                                    <li><strong>Web Technologies:</strong> HTML, CSS, JavaScript</li>
+                                    <li><strong>Frameworks:</strong> Streamlit, Flask</li>
+                                    <li><strong>Data and Analytics:</strong> Matplotlib, Seaborn, Scikit-learn,
+                                        TensorFlow, Pandas, NumPy, SQL, MS Excel, Power BI</li>
+                                    <li><strong>Tools/Platforms:</strong> MySQL, GitHub, Netlify, OBS Studio, Oracle DB
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="cv-section">
+                                <h4>Projects</h4>
+                                <hr class="cv-divider">
+                                <div class="cv-item">
+                                    <div class="cv-item-header">
+                                        <strong>Meta Dashboard</strong>
+                                        <span>Nov '25 - Dec '25</span>
+                                    </div>
+                                    <ul>
+                                        <li>Developed an interactive Power BI dashboard to analyse Meta advertising
+                                            performance.</li>
+                                        <li>Enabled audience demographic and geographic insights tracking.</li>
+                                    </ul>
+                                </div>
+                                <div class="cv-item">
+                                    <div class="cv-item-header">
+                                        <strong>Excel Dashboard</strong>
+                                        <span>Jun '25 - Jul '25</span>
+                                    </div>
+                                    <ul>
+                                        <li>Assembled a comprehensive interactive Excel dashboard to portray and analyse
+                                            dataset insights.</li>
+                                        <li>Applied advanced Excel functions, including Pivot Tables, Pivot Charts,
+                                            slicers, and formulas.</li>
+                                    </ul>
+                                </div>
+                                <div class="cv-item">
+                                    <div class="cv-item-header">
+                                        <strong>From Data to Dollars</strong>
+                                        <span>Feb '25 - Apr '25</span>
+                                    </div>
+                                    <ul>
+                                        <li>Built a data-driven Python project that explores salary trends for roles in
+                                            Artificial Intelligence.</li>
+                                        <li>Deployed a Linear Regression model from scratch.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-hidden">
+            <div class="container glass-card text-center text-container-narrow">
+                <h2 class="section-title">Let's Connect</h2>
+                <p>I am eagerly waiting to bring my analytical mindset to a forward-thinking organization. Feel free to
+                    reach out to me for opportunities or just to say hi!</p>
+                <div class="contact-details">
+                    <a href="mailto:satwikkumar2105@gmail.com" class="contact-link"><i
+                            class="fa-regular fa-envelope"></i> satwikkumar2105@gmail.com</a>
+                    <a href="tel:+918092990431" class="contact-link"><i class="fa-solid fa-phone"></i>
+                        +91-8092990431</a>
+                </div>
+                <div class="social-links large">
+                    <a href="https://www.linkedin.com/in/satwikkumar1/" target="_blank" aria-label="LinkedIn"><i
+                            class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/InevitableSk" target="_blank" aria-label="GitHub"><i
+                            class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Satwik Kumar. Designed with passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
